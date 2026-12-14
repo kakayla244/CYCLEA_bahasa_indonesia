@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F5F0">
+  <meta name="description" content="CYCLEA — Your Cycle, Your Body, Your Care. Edukasi dan pendamping kesehatan menstruasi.">
+  <title>CYCLEA — Your Cycle, Your Body, Your Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <section id="welcome" class="welcome-screen">
+      <nav class="landing-nav"><a class="brand" href="#"><span class="brand-mark">◒</span>CYCLEA</a><div><button class="btn btn-quiet" data-auth="login">Masuk</button><button class="btn btn-primary" data-auth="register">Mulai <span>↗</span></button></div></nav>
+      <main class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i> MENSTRUAL HEALTH & WELLNESS</span>
+          <h1>Pahami siklusmu.<br><em>Kenali tubuhmu.</em></h1>
+          <p class="lead">Ruang pribadimu untuk memahami kesehatan menstruasi, mencatat siklus, dan merawat diri dengan percaya diri.</p>
+          <div class="hero-actions"><button class="btn btn-primary btn-large" data-auth="register">Mulai perjalananmu <span>↗</span></button><button class="text-link" data-auth="login">Saya sudah punya akun</button></div>
+          <div class="trust-line"><span>✳</span> Cara yang lebih tenang dan penuh kepedulian untuk mengenal tubuhmu.</div>
+        </div>
+        <div class="hero-art">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="sun-disc"><div class="moon-shape"></div><span class="spark s1">✳</span><span class="spark s2">✧</span><span class="spark s3">·</span></div>
+          <div class="art-note note-top"><span class="note-dot"></span> Your body, your rhythm</div>
+          <div class="art-note note-bottom"><b>01 — 04</b><span>Every phase tells a story.</span></div>
+          <svg class="leaf-art" viewBox="0 0 220 260" aria-hidden="true"><path d="M15 244C88 190 89 104 177 15M61 194C24 157 19 128 25 102c37 5 60 30 57 64M93 145c-1-47 20-77 57-94 14 35 3 70-34 94M36 225c-4-34 10-58 37-74 13 28 6 53-37 74M133 90c31-6 54 3 72 28-23 22-51 20-72-28" fill="none" stroke="#71856f" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </div>
+      </main>
+      <section class="feature-strip"><div><span>01</span><b>Kenali ritme tubuh</b><small>Catat siklusmu dengan lebih mudah.</small></div><div><span>02</span><b>Belajar tanpa mitos</b><small>Edukasi kesehatan berdasarkan informasi tepercaya.</small></div><div><span>03</span><b>Rawat dirimu</b><small>Langkah kecil untuk hari yang lebih baik.</small></div></section>
+      <footer class="landing-footer">CYCLEA <span>SIKLUSMU, TUBUHMU, PERHATIANMU.</span><span>Ruang edukasi dan kesehatan · 2026</span></footer>
+    </section>
+    <section id="auth" class="auth-screen hidden">
+      <button class="back-link" id="backWelcome">← Kembali ke beranda</button>
+      <div class="auth-card"><div class="auth-brand"><span class="brand-mark">◒</span><span>CYCLEA</span></div><div class="eyebrow">RUANG UNTUK MEMAHAMI DIRIMU</div><h2 id="authTitle">Selamat datang kembali.</h2><p id="authDesc">Lanjutkan perjalananmu.</p>
+        <form id="authForm"><label id="nameWrap" class="hidden">Nama panggilan<input id="authName" autocomplete="name" placeholder="Kami boleh memanggilmu siapa?"></label><label>Alamat email<input id="authEmail" type="email" required autocomplete="email" placeholder="you@example.com"></label><label>Kata sandi<div class="password-wrap"><input id="authKata sandi" type="password" required minlength="6" autocomplete="current-password" placeholder="Minimal 6 karakter"><button type="button" id="toggleKata sandi">Lihat</button></div></label><button class="btn btn-primary btn-wide" id="authSubmit">Masuk <span>↗</span></button><p id="authMessage" class="form-message"></p></form>
+        <button class="text-link auth-switch" id="authSwitch">Baru di CYCLEA? Buat akun</button><button class="text-link" id="forgotBtn">Lupa kata sandi?</button><small class="demo-note">Mode demo: akun dan data hanya tersimpan di browser ini, bukan autentikasi daring.</small>
+      </div>
+    </section>
+    <section id="workspace" class="workspace hidden">
+      <aside class="sidebar" id="sidebar"><a class="brand side-brand" href="#"><span class="brand-mark">◒</span>CYCLEA</a><div class="side-caption">RUANG KESEHATANMU</div><nav id="mainNav">
+        <button class="nav-item active" data-page="dashboard"><span>⌂</span>Beranda</button>
+        <button class="nav-item" data-page="tracker"><span>◷</span>Pelacak siklus</button>
+        <button class="nav-item" data-page="mood"><span>☼</span>Jurnal suasana hati</button>
+        <button class="nav-item" data-page="symptoms"><span>✳</span>Catatan gejala</button>
+        <div class="nav-caption">BELAJAR & JELAJAHI</div>
+        <button class="nav-item" data-page="education"><span>◌</span>Edukasi siklus menstruasi</button>
+        <button class="nav-item" data-page="myths"><span>✧</span>Mitos atau fakta</button>
+        <button class="nav-item" data-page="care"><span>♡</span>Perawatan menstruasi</button>
+        <button class="nav-item" data-page="avoid"><span>＋</span>Yang dianjurkan & dihindari</button>
+        <button class="nav-item" data-page="nutrition"><span>❋</span>Panduan nutrisi</button>
+        <button class="nav-item" data-page="health"><span>✚</span>Pusat informasi kesehatan</button>
+        <div class="nav-caption">KEBIASAAN HARIAN</div>
+        <button class="nav-item" data-page="selfcare"><span>☑</span>Perawatan diri harian</button>
+        <button class="nav-item" data-page="journal"><span>✎</span>Jurnal untuk tubuhku</button>
+        <button class="nav-item" data-page="quiz"><span>◎</span>Kuis kenali siklusmu</button>
+        <button class="nav-item" data-page="profile"><span>◉</span>Profil & pengaturan</button>
+      </nav><div class="sidebar-bottom"><div class="lumi-mini">☾</div><div><b>Pesan dari Lumi</b><small>Setiap siklus memiliki keunikannya.</small></div></div></aside>
+      <main class="main-area"><header class="topbar"><button id="menuToggle" class="mobile-menu">☰</button><div class="breadcrumb">YOUR SPACE <span>/</span> <b id="currentSection">DASHBOARD</b></div><div class="top-user"><span class="avatar" id="userAvatar">C</span><span id="userNameTop">Guest</span><button class="icon-btn" data-page="profile" aria-label="Profile settings">⌄</button></div></header><div id="pageContent" class="page-content"></div><footer class="app-footer">CYCLEA · Your Cycle, Your Body, Your Care <span>Educational information, not a medical diagnosis.</span></footer></main>
+    </section>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
